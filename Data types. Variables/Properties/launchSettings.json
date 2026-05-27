@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Data types. Variables": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
